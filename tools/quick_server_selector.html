@@ -139,7 +139,7 @@
 
   const config_table_json = {
     "EPC":{ "4G":"✅特惠EPC【4G】", "8G":"✅特惠EPC【8G】", "16G":"✅特惠EPC【16G】" },
-    "R3K":{ "6G":"⬆️性能R3K【6G】", "12G":"⬆️性能R3K【12G】" },
+    "R3K":{ "6G":"⬆️优享R3K【6G】", "12G":"⬆️优享R3K【12G】" },
     "R5K":{ "8G":"⭐至尊R5K【8G】", "16G":"⭐至尊R5K【16G】" },
     "R7K":{ "16G":"⚡顶配R7K【16G】", "32G":"⚡顶配R7K【32G】" }
   };
@@ -271,7 +271,7 @@
 
   function lookupLabel(category, size) {
     const map = {
-      '特惠':['EPC'], '性能':['R3K','R5K'], '至尊':['R5K','R7K'], '顶配':['R7K'], '原版':['EPC']
+      '特惠':['EPC'], '优享':['R3K','R5K'], '至尊':['R5K','R7K'], '顶配':['R7K'], '原版':['EPC']
     };
     const prefs = map[category] || ['R5K','R3K','EPC','R7K'];
     
@@ -292,29 +292,29 @@
     if (selectedGame === 'minecraft') {
       if (modCount === 0) {
         if (players <= 10) { category='特惠'; size='4G'; }
-        else if (players <= 15) { category='性能'; size='6G'; }
+        else if (players <= 15) { category='优享'; size='6G'; }
         else if (players <= 20) { category='特惠'; size='8G'; }
-        else if (players < 30) { category='性能'; size='12G'; }
+        else if (players < 30) { category='优享'; size='12G'; }
         else { category='至尊'; size='16G'; }
       } else if (modCount < 50) {
         if (players < 4) { category='特惠'; size='4G'; }
-        else if (players < 6) { category='性能'; size='6G'; }
+        else if (players < 6) { category='优享'; size='6G'; }
         else if (players < 8) { category='至尊'; size='8G'; }
-        else if (players < 12) { category='性能'; size='12G'; }
+        else if (players < 12) { category='优享'; size='12G'; }
         else if (players < 20) { category='至尊'; size='16G'; }
         else if (players <= 25) { category='顶配'; size='16G'; }
         else { category='顶配'; size='32G'; }
       } else if (modCount < 100) {
         if (players < 4) { category='特惠'; size='8G'; }
         else if (players < 8) { category='至尊'; size='8G'; }
-        else if (players < 10) { category='性能'; size='12G'; }
+        else if (players < 10) { category='优享'; size='12G'; }
         else if (players < 15) { category='至尊'; size='16G'; }
         else if (players <= 25) { category='顶配'; size='16G'; }
         else { category='顶配'; size='32G'; }
       } else if (modCount <= 250) {
-        if (players < 4) { category='性能'; size='6G'; }
+        if (players < 4) { category='优享'; size='6G'; }
         else if (players < 6) { category='至尊'; size='8G'; }
-        else if (players < 8) { category='性能'; size='12G'; }
+        else if (players < 8) { category='优享'; size='12G'; }
         else if (players <= 12) { category='至尊'; size='16G'; }
         else if (players <= 20) { category='顶配'; size='16G'; }
         else { category='顶配'; size='32G'; }
@@ -354,16 +354,16 @@
 
       if (!hasMod) {
         if (players < 6) { category='特惠'; size='4G'; }
-        else if (players < 8) { category='性能'; size='6G'; }
+        else if (players < 8) { category='优享'; size='6G'; }
         else { category='至尊'; size='8G'; }
       } else {
         if (largeMods) {
-          if (players < 4) { category='性能'; size='6G'; }
+          if (players < 4) { category='优享'; size='6G'; }
           else if (players < 9) { category='至尊'; size='8G'; }
           else { category='顶配'; size='16G'; }
         } else {
           if (players < 4) { category='特惠'; size='4G'; }
-          else if (players < 7) { category='性能'; size='6G'; }
+          else if (players < 7) { category='优享'; size='6G'; }
           else if (players <= 10) { category='至尊'; size='8G'; }
           else { category='顶配'; size='16G'; }
         }
