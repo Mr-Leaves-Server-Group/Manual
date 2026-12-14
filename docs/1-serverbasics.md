@@ -66,6 +66,8 @@ SFTP 连接信息、重装服务器
 <div style="height:10px"></div>  <!-- 完美间距 -->
 ### 2.10.系统日志
 安装 / 启动 / 关机 / 模组 的完整脚本日志（开服失败、模组下载失败先看这里）  
+**ℹ️ 注意：但该日志不提供任何游戏运行时的日志**  
+**ℹ️ 运行时日志在Console里，或在对应游戏的logs文件夹里。**  
 ![系统日志](/assets/1.0/syslogs.png)
 <div align="center"><strong>✅日志可点击分页切换</strong></div>
 <div align="center"><strong>⚠️报错请整段复制给客服，不要只截最后一行。</strong></div>
